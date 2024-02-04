@@ -12,4 +12,4 @@ To know more about our project read our [README](https://github.com/Arquisoft/wi
 * Gonzalo Suárez Losada            UO283928@uniovi.es
 
 ## Extra information about the project
-[Notion](https://towering-glove-26e.notion.site/ASW-052c253414ee4895afbe08b7ef943106)
+[Internal notes](https://towering-glove-26e.notion.site/ASW-052c253414ee4895afbe08b7ef943106)
