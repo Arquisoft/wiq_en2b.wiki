@@ -12,7 +12,7 @@ We were discussing about the usage of React framework, the structure of a React 
 
 We also do changes in the readme to include the names of the members and also tried to do pull requests to practice for the future.
 
-## Isues that remaine open
+## Isues that remain open
 
 * [#1](https://github.com/Arquisoft/wiq_en2b/issues/1)
 * [#2](https://github.com/Arquisoft/wiq_en2b/issues/2)
