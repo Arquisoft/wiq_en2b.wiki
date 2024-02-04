@@ -7,7 +7,7 @@ We've been researching SPARQL and how to apply it to the project. We decided to 
 ## Issues discussed
 The Lab Assignment was read.
 
-## Closing issues
+### Closing issues
 We were closing the issue [#1](https://github.com/Arquisoft/wiq_en2b/issues/1).
 
 ### Wiki
