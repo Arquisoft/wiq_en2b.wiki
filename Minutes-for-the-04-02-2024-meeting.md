@@ -25,7 +25,7 @@ A new issue ([#12](https://github.com/Arquisoft/wiq_en2b/issues/12)) was created
 ### SPARQL
 Discussion on how to use SPARQL with Java Spring Boot and control the response time of the queries done. The use of the Jena SPARQL API project was discussed, which offers a library providing access to SPARQL queries.
 
-## Isues that remain open
+## Issues that remain open
 * [#2](https://github.com/Arquisoft/wiq_en2b/issues/2)
 * [#4](https://github.com/Arquisoft/wiq_en2b/issues/4)
 * [#5](https://github.com/Arquisoft/wiq_en2b/issues/5)
