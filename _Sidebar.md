@@ -1,2 +1,2 @@
 - Design decision records:
- - [Webapp main technology](https://github.com/Arquisoft/wiq_en2b/wiki/Webapp-main-technology)
+  - [Webapp main technology](https://github.com/Arquisoft/wiq_en2b/wiki/Webapp-main-technology)
