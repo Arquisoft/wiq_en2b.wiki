@@ -1,2 +1,3 @@
 - Design decision records:
-  - [Webapp main technology](https://github.com/Arquisoft/wiq_en2b/wiki/Webapp-main-technology)
+  - [Main webapp technology](https://github.com/Arquisoft/wiq_en2b/wiki/Webapp-main-technology)
+  - [React technology to be used](https://github.com/Arquisoft/wiq_en2b/wiki/React-technology-to-be-used-by-the-frontend-team)
