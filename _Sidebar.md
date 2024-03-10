@@ -1,1 +1,1 @@
-- Design decision record
+- Design decision records
