@@ -3,3 +3,4 @@
   - [React technology to be used](https://github.com/Arquisoft/wiq_en2b/wiki/React-technology-to-be-used-by-the-frontend-team)
   - [Main backend technology](https://github.com/Arquisoft/wiq_en2b/wiki/Main-backend-techonology)
   - [Replacing MongoDB with a relational DBMS](https://github.com/Arquisoft/wiq_en2b/wiki/Replacing-MongoDB-with-a-relational-DBMS)
+  - [Question Generator moduule](https://github.com/Arquisoft/wiq_en2b/wiki/_new)
