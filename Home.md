@@ -35,6 +35,9 @@ Gonzalo Suárez Losada | <a href="https://github.com/uo283928"><img src="https:/
 19. [28/03/2024](https://github.com/Arquisoft/wiq_en2b/wiki/Minutes-for-the-28-03-2024-reunion)
 20. [02/04/2024](https://github.com/Arquisoft/wiq_en2b/wiki/Minutes-for-the-02-04-2024-laboratory-session)
 21. [14/04/2024](https://github.com/Arquisoft/wiq_en2b/wiki/Minutes-for-the-14-04-2024-meeting)
+22. [16/04/2024]()
+23. [21/04/2024]()
+23. [23/04/2024](https://github.com/Arquisoft/wiq_en2b/wiki/Minutes-for-the-23-04-2024-laboratory-session)
 
 ## Extra information about the project 🧵
 [Internal notes](https://towering-glove-26e.notion.site/ASW-052c253414ee4895afbe08b7ef943106)
